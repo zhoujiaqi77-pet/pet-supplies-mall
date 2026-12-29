@@ -1,0 +1,458 @@
+{
+  "source": "本地 JSON 商品库（静态演示版）",
+  "version": "1.0",
+  "updatedAt": "2026-12-29",
+  "categories": [
+    {
+      "id": 1,
+      "name": "猫砂清洁",
+      "sort": 1
+    },
+    {
+      "id": 2,
+      "name": "主粮",
+      "sort": 2
+    },
+    {
+      "id": 3,
+      "name": "玩具",
+      "sort": 3
+    },
+    {
+      "id": 4,
+      "name": "零食",
+      "sort": 4
+    },
+    {
+      "id": 5,
+      "name": "出行用品",
+      "sort": 5
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "categoryId": 1,
+      "categoryName": "猫砂清洁",
+      "name": "海洋之风豆腐猫砂",
+      "subtitle": "低尘结团，快速吸收异味",
+      "price": 129.0,
+      "originalPrice": 161.25,
+      "mainImage": "/uploads/seed-cat-litter.jpg",
+      "petType": "CAT",
+      "description": "植物豆腐原料，结团紧实，可溶于水，适合日常清理。",
+      "sales": 328,
+      "status": 1,
+      "tags": [
+        "除臭",
+        "低尘"
+      ],
+      "skus": [
+        {
+          "id": 1001,
+          "productId": 1,
+          "specJson": "{\"规格\": \"2.5kg 单袋\"}",
+          "price": 129.0,
+          "stock": 120,
+          "image": "/uploads/seed-cat-litter.jpg",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "categoryId": 2,
+      "categoryName": "主粮",
+      "name": "高蛋白冻干猫粮",
+      "subtitle": "鲜肉冻干，营养更均衡",
+      "price": 189.0,
+      "originalPrice": 236.25,
+      "mainImage": "/uploads/seed-cat-food.jpg",
+      "petType": "CAT",
+      "description": "高动物蛋白配方，添加冻干颗粒，适口性好。",
+      "sales": 256,
+      "status": 1,
+      "tags": [
+        "高蛋白",
+        "冻干"
+      ],
+      "skus": [
+        {
+          "id": 1002,
+          "productId": 2,
+          "specJson": "{\"规格\": \"1.8kg\"}",
+          "price": 189.0,
+          "stock": 80,
+          "image": "/uploads/seed-cat-food.jpg",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "categoryId": 5,
+      "categoryName": "出行用品",
+      "name": "宠物智能恒温饮水机",
+      "subtitle": "循环过滤，恒温饮水",
+      "price": 99.0,
+      "originalPrice": 123.75,
+      "mainImage": "/uploads/seed-fountain.jpg",
+      "petType": "ALL",
+      "description": "静音循环过滤，让宠物随时喝到干净的水。",
+      "sales": 198,
+      "status": 1,
+      "tags": [
+        "便携",
+        "出行"
+      ],
+      "skus": [
+        {
+          "id": 1003,
+          "productId": 3,
+          "specJson": "{\"容量\": \"2L\"}",
+          "price": 99.0,
+          "stock": 60,
+          "image": "/uploads/seed-fountain.jpg",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "categoryId": 2,
+      "categoryName": "主粮",
+      "name": "低敏冻干狗粮",
+      "subtitle": "单一肉源，低敏配方",
+      "price": 258.0,
+      "originalPrice": 322.5,
+      "mainImage": "/uploads/seed-dog-food.jpg",
+      "petType": "DOG",
+      "description": "适合敏感肠胃狗狗，添加膳食纤维与益生元。",
+      "sales": 176,
+      "status": 1,
+      "tags": [
+        "高蛋白",
+        "冻干"
+      ],
+      "skus": [
+        {
+          "id": 1004,
+          "productId": 4,
+          "specJson": "{\"规格\": \"3kg\"}",
+          "price": 258.0,
+          "stock": 70,
+          "image": "/uploads/seed-dog-food.jpg",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "categoryId": 3,
+      "categoryName": "玩具",
+      "name": "猫咪自动逗猫棒",
+      "subtitle": "自动摆动，陪伴解闷",
+      "price": 79.0,
+      "originalPrice": 98.75,
+      "mainImage": "/uploads/seed-toy.jpg",
+      "petType": "CAT",
+      "description": "多档摆动模式，耐抓耐磨，适合室内猫咪。",
+      "sales": 412,
+      "status": 1,
+      "tags": [
+        "耐咬",
+        "互动"
+      ],
+      "skus": [
+        {
+          "id": 1005,
+          "productId": 5,
+          "specJson": "{\"颜色\": \"暖橙\"}",
+          "price": 79.0,
+          "stock": 100,
+          "image": "/uploads/seed-toy.jpg",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "categoryId": 1,
+      "categoryName": "猫砂清洁",
+      "name": "膨润土混合猫砂",
+      "subtitle": "强效除臭，结团迅速",
+      "price": 369.0,
+      "originalPrice": 461.25,
+      "mainImage": "/uploads/seed-cat-litter.jpg",
+      "petType": "CAT",
+      "description": "膨润土与豆腐砂混合，兼顾结团与低尘。",
+      "sales": 145,
+      "status": 1,
+      "tags": [
+        "除臭",
+        "低尘"
+      ],
+      "skus": [
+        {
+          "id": 1006,
+          "productId": 6,
+          "specJson": "{\"规格\": \"10kg\"}",
+          "price": 369.0,
+          "stock": 40,
+          "image": "/uploads/seed-cat-litter.jpg",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "categoryId": 4,
+      "categoryName": "零食",
+      "name": "宠物零食鸡肉干",
+      "subtitle": "原切鸡肉，训练奖励",
+      "price": 79.0,
+      "originalPrice": 98.75,
+      "mainImage": "/uploads/seed-snack.jpg",
+      "petType": "ALL",
+      "description": "低温烘干，无添加诱食剂，适合日常训练奖励。",
+      "sales": 286,
+      "status": 1,
+      "tags": [
+        "营养",
+        "适口"
+      ],
+      "skus": [
+        {
+          "id": 1007,
+          "productId": 7,
+          "specJson": "{\"规格\": \"300g\"}",
+          "price": 79.0,
+          "stock": 150,
+          "image": "/uploads/seed-snack.jpg",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "categoryId": 5,
+      "categoryName": "出行用品",
+      "name": "便携宠物出行包",
+      "subtitle": "透气便携，外出轻松",
+      "price": 159.0,
+      "originalPrice": 198.75,
+      "mainImage": "/uploads/seed-bag.jpg",
+      "petType": "ALL",
+      "description": "多面透气网布，可手提可肩背，适合短途出行。",
+      "sales": 132,
+      "status": 1,
+      "tags": [
+        "便携",
+        "出行"
+      ],
+      "skus": [
+        {
+          "id": 1008,
+          "productId": 8,
+          "specJson": "{\"颜色\": \"奶油白\"}",
+          "price": 159.0,
+          "stock": 35,
+          "image": "/uploads/seed-bag.jpg",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "categoryId": 1,
+      "categoryName": "猫砂清洁",
+      "name": "除臭豆腐猫砂",
+      "subtitle": "活性炭除臭，低尘环保",
+      "price": 219.0,
+      "originalPrice": 273.75,
+      "mainImage": "/uploads/seed-cat-litter.jpg",
+      "petType": "CAT",
+      "description": "添加活性炭颗粒，除臭更强，结团快速。",
+      "sales": 167,
+      "status": 1,
+      "tags": [
+        "除臭",
+        "低尘"
+      ],
+      "skus": [
+        {
+          "id": 1009,
+          "productId": 9,
+          "specJson": "{\"规格\": \"6L\"}",
+          "price": 219.0,
+          "stock": 55,
+          "image": "/uploads/seed-cat-litter.jpg",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "categoryId": 4,
+      "categoryName": "零食",
+      "name": "大型犬磨牙洁齿棒",
+      "subtitle": "耐咬磨牙，辅助洁齿",
+      "price": 368.0,
+      "originalPrice": 460.0,
+      "mainImage": "/uploads/seed-snack.jpg",
+      "petType": "DOG",
+      "description": "适合中大型犬，耐咬耐磨，帮助减少牙垢。",
+      "sales": 121,
+      "status": 1,
+      "tags": [
+        "营养",
+        "适口"
+      ],
+      "skus": [
+        {
+          "id": 1010,
+          "productId": 10,
+          "specJson": "{\"规格\": \"10 支装\"}",
+          "price": 368.0,
+          "stock": 30,
+          "image": "/uploads/seed-snack.jpg",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "categoryId": 3,
+      "categoryName": "玩具",
+      "name": "瓦楞纸猫抓板",
+      "subtitle": "高密度瓦楞，耐抓耐磨",
+      "price": 59.0,
+      "originalPrice": 73.75,
+      "mainImage": "/uploads/seed-scratcher.jpg",
+      "petType": "CAT",
+      "description": "加厚高密度瓦楞纸，可双面使用，附赠猫薄荷粉。",
+      "sales": 96,
+      "status": 1,
+      "tags": [
+        "耐咬",
+        "互动"
+      ],
+      "skus": [
+        {
+          "id": 1011,
+          "productId": 11,
+          "specJson": "{\"规格\": \"标准款\"}",
+          "price": 59.0,
+          "stock": 90,
+          "image": "/uploads/seed-scratcher.jpg",
+          "status": 1
+        },
+        {
+          "id": 1012,
+          "productId": 11,
+          "specJson": "{\"规格\": \"加大款\"}",
+          "price": 89.0,
+          "stock": 45,
+          "image": "/uploads/seed-scratcher.jpg",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "categoryId": 4,
+      "categoryName": "零食",
+      "name": "宠物益生菌营养粉",
+      "subtitle": "调理肠胃，改善软便",
+      "price": 89.0,
+      "originalPrice": 111.25,
+      "mainImage": "/uploads/seed-snack.jpg",
+      "petType": "ALL",
+      "description": "复合益生菌配方，拌粮喂食，帮助维护肠道菌群平衡。",
+      "sales": 143,
+      "status": 1,
+      "tags": [
+        "营养",
+        "适口"
+      ],
+      "skus": [
+        {
+          "id": 1013,
+          "productId": 12,
+          "specJson": "{\"规格\": \"30 袋装\"}",
+          "price": 89.0,
+          "stock": 88,
+          "image": "/uploads/seed-snack.jpg",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "categoryId": 5,
+      "categoryName": "出行用品",
+      "name": "反光尼龙牵引绳",
+      "subtitle": "夜间反光，握感舒适",
+      "price": 89.0,
+      "originalPrice": 111.25,
+      "mainImage": "/uploads/seed-bag.jpg",
+      "petType": "DOG",
+      "description": "加宽尼龙织带配反光丝，夜间遛狗更安全，可调节长度。",
+      "sales": 74,
+      "status": 1,
+      "tags": [
+        "便携",
+        "出行"
+      ],
+      "skus": [
+        {
+          "id": 1014,
+          "productId": 13,
+          "specJson": "{\"颜色\": \"暖橙\", \"长度\": \"1.5m\"}",
+          "price": 89.0,
+          "stock": 60,
+          "image": "/uploads/seed-bag.jpg",
+          "status": 1
+        },
+        {
+          "id": 1015,
+          "productId": 13,
+          "specJson": "{\"颜色\": \"深空灰\", \"长度\": \"1.5m\"}",
+          "price": 89.0,
+          "stock": 52,
+          "image": "/uploads/seed-bag.jpg",
+          "status": 1
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "categoryId": 3,
+      "categoryName": "玩具",
+      "name": "半封闭保暖猫窝",
+      "subtitle": "加厚绒面，四季可用",
+      "price": 169.0,
+      "originalPrice": 211.25,
+      "mainImage": "/uploads/seed-bed.jpg",
+      "petType": "CAT",
+      "description": "半封闭设计给猫咪安全感，可拆洗绒面，底部防滑。",
+      "sales": 68,
+      "status": 1,
+      "tags": [
+        "耐咬",
+        "互动"
+      ],
+      "skus": [
+        {
+          "id": 1016,
+          "productId": 14,
+          "specJson": "{\"颜色\": \"奶油白\", \"尺寸\": \"M\"}",
+          "price": 169.0,
+          "stock": 40,
+          "image": "/uploads/seed-bed.jpg",
+          "status": 1
+        }
+      ]
+    }
+  ]
+}
