@@ -1,0 +1,1 @@
+import{r as e}from"./request-CxI_vqjv.js";function o(){return e.get("/categories")}function n(t){return e.get("/products",{params:t})}function u(t){return e.get(`/products/${t}`)}function c(t){return e.get("/recommend",{params:t})}export{o as a,n as b,u as c,c as g};

@@ -1,0 +1,1 @@
+import{i as c}from"./index-Ddf-9z1y.js";const e=c({items:[]});let m=0;function d(s,t="success",a=2600){const i=++m;e.items.push({id:i,message:s||"",type:t}),window.setTimeout(()=>{const o=e.items.findIndex(n=>n.id===i);o>-1&&e.items.splice(o,1)},a)}function f(s,t="操作失败，请稍后重试"){d(s&&s.message||t,"error",3200)}export{d as a,f as b,e as t};

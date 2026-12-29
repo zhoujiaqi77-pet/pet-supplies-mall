@@ -1,0 +1,1 @@
+import{r as e}from"./request-CxI_vqjv.js";function n(){return e.get("/pets")}function u(t){return e.post("/pets",t)}function p(t,r){return e.put(`/pets/${t}`,r)}function o(t){return e.delete(`/pets/${t}`)}export{u as c,o as d,n as l,p as u};
