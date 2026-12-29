@@ -1,1 +1,0 @@
-import{r as e}from"./request-CxI_vqjv.js";function n(r){return e.post("/orders/preview",r)}function o(r){return e.post("/orders",r)}function s(r){return e.get("/orders",{params:r})}function c(r){return e.get(`/orders/${r}`)}function d(r){return e.post(`/orders/${r}/cancel`)}function u(r){return e.post(`/orders/${r}/confirm`)}export{d as a,u as b,o as c,c as d,s as f,n as p};
